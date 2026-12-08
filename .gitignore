@@ -1,0 +1,27 @@
+# Dependencies (reinstalled with npm install)
+node_modules/
+
+# Python build/cache files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Personal data: the SQLite databases hold real balances and must never be committed.
+# Each module creates its database on first run; seed demo data with seedDemo.py.
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Build output
+dist/
+*.exe
+
+# Editor / tool leftovers
+tempCodeRunnerFile.py
+
+# Secrets
+.env
+.env.*
